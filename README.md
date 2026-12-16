@@ -2,6 +2,8 @@
 
 An end-to-end Machine Learning pipeline and interactive web application for real-time second-hand vehicle price prediction, powered by **LightGBM**, **Scikit-Learn**, and **Streamlit**.
 
+Live Demo -> https://arabam-used-car-price-prediction-gapcly9htsdr65jsyeqnqd.streamlit.app/
+
 ---
 
 ## 📌 Project Overview
